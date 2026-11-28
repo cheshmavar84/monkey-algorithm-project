@@ -9,10 +9,11 @@
 - `requirements.txt` وابستگی‌های لازم
 
 ## اجرا
-نیازمند Python 3.10 یا جدیدتر است.
+
 
 ```bash
 pip install -r requirements.txt
 python monkey_project.py
 ```
 
+با تشکر از شما استاد گرامی
