@@ -1,6 +1,0 @@
-﻿function,comparison,wilcoxon_p_raw
-Ackley,MA vs Adaptive-MA,0.02084985189139843
-Griewank,MA vs Adaptive-MA,1.0609626770019531e-05
-Rastrigin,MA vs Adaptive-MA,0.1641840822994709
-Rosenbrock,MA vs Adaptive-MA,0.004338232800364494
-Sphere,MA vs Adaptive-MA,0.00020912662148475647
